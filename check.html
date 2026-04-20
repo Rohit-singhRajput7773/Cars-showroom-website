@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jaipur Motors — Best Cars & Bikes 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav" id="mainNav">
+    <div class="nav-left">
+      <div class="logo">Jaipur Motors</div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#cars-section">Cars</a>
+        <a href="#bikes-section">Bikes</a>
+        <a href="#best2025">Best 2025</a>
+        <a href="#videos">Videos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="closeMob()">Home</a>
+    <a href="#cars-section" onclick="closeMob()">Cars</a>
+    <a href="#bikes-section" onclick="closeMob()">Bikes</a>
+    <a href="#best2025" onclick="closeMob()">Best 2025</a>
+    <a href="#videos" onclick="closeMob()">Videos</a>
+    <a href="#contact" onclick="closeMob()">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-slide" id="heroSlider">
+      <div class="hero-img" style="background-image: url('cars/heroCars.avif');"></div>
+      <div class="hero-img" style="background-image: url('cars/carsHero.jpg');"></div>
+      <div class="hero-img" style="background-image: url('hero cars.avif');"></div>
+      <div class="hero-img" style="background-image: url('bikes/XUV 700 car.avif');"></div>
+      <div class="hero-img" style="background-image: url('bikes/BMW car.jpg');"></div>
+    </div>
+    <div class="hero-overlay">
+      <div class="hero-cta">
+        <h1>Find Your Perfect Ride with Jaipur Motors</h1>
+        <p class="sub">Modern design • Trusted brands • Flexible EMI</p>
+        <div class="hero-btns">
+          <a class="btn primary" href="#cars-section">Explore Cars</a>
+          <a class="btn ghost" href="#bikes-section">Explore Bikes</a>
+        </div>
+      </div>
+    </div>
+    <button class="hero-arrow left" onclick="prevHero()" aria-label="Previous slide">&#10094;</button>
+    <button class="hero-arrow right" onclick="nextHero()" aria-label="Next slide">&#10095;</button>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- FEATURED CARS -->
+  <section id="cars-section" class="section">
+    <h2 class="section-title">Featured Cars</h2>
+    <div class="cards-grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=800&auto=format&fit=crop" alt="Lamborghini Huracan">
+        <div class="card-body">
+          <h3 class="company">Lamborghini</h3>
+          <div class="model">Huracan</div>
+          <p class="about">A sleek supercar with premium features and breathtaking performance.</p>
+          <div class="meta"><div class="price">₹4.9 Cr</div><div class="emi">EMI: ₹50,000/mo</div></div>
+          <a class="btn outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="cars/mercidesCard.jpg" alt="Mercedes AMG GT">
+        <div class="card-body">
+          <h3 class="company">Mercedes</h3>
+          <div class="model">AMG GT</div>
+          <p class="about">Spacious SUV with advanced safety & infotainment systems.</p>
+          <div class="meta"><div class="price">₹3.5 Cr</div><div class="emi">EMI: ₹3,80,900/mo</div></div>
+          <a class="btn outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="cars/carsHero.jpg" alt="Dodge Challenger">
+        <div class="card-body">
+          <h3 class="company">Dodge Challenger</h3>
+          <div class="model">First Generation</div>
+          <p class="about">Iconic American muscle — economical, powerful, and reliable.</p>
+          <div class="meta"><div class="price">₹1.25 Cr</div><div class="emi">EMI: ₹2,70,000/mo</div></div>
+          <a class="btn outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=800&auto=format&fit=crop" alt="McLaren 720S">
+        <div class="card-body">
+          <h3 class="company">McLaren 720S</h3>
+          <div class="model">720S</div>
+          <p class="about">Refined performance, luxury interior & long-term reliability.</p>
+          <div class="meta"><div class="price">₹5.6 Cr</div><div class="emi">EMI: ₹9,91,600/mo</div></div>
+          <a class="btn outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- BEST CARS OF 2025 -->
+  <section id="best2025" class="section">
+    <h2 class="section-title">Best Cars of 2025</h2>
+    <div class="cards-grid cards-grid-8">
+      <article class="card small">
+        <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=600&auto=format&fit=crop" alt="Audi R8">
+        <div class="card-body">
+          <h3 class="company">Audi R8</h3><div class="model">R8 V10</div>
+          <p class="about">German engineering excellence — powerful and precise.</p>
+          <div class="meta"><div class="price">₹2.5 Cr</div><div class="emi">EMI: ₹4,20,000/mo</div></div>
+          <a class="btn tiny outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card small">
+        <img src="best car/honda city cars.avif" alt="Honda City">
+        <div class="card-body">
+          <h3 class="company">Honda</h3><div class="model">City</div>
+          <p class="about">Popular sedan with balance of comfort & efficiency.</p>
+          <div class="meta"><div class="price">₹11.9 L</div><div class="emi">EMI: ₹13,300/mo</div></div>
+          <a class="btn tiny outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card small">
+        <img src="best car/kia seltas.jpeg" alt="Kia Seltos">
+        <div class="card-body">
+          <h3 class="company">Kia</h3><div class="model">Seltos</div>
+          <p class="about">A compact and rugged SUV. The 2025 model is available.</p>
+          <div class="meta"><div class="price">₹14.5 L</div><div class="emi">EMI: ₹16,400/mo</div></div>
+          <a class="btn tiny outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card small">
+        <img src="best car/hyundai venue.jpeg" alt="Hyundai Venue">
+        <div class="card-body">
+          <h3 class="company">Hyundai</h3><div class="model">Venue</div>
+          <p class="about">Compact SUV with tech-packed features.</p>
+          <div class="meta"><div class="price">₹8.9 L</div><div class="emi">EMI: ₹10,200/mo</div></div>
+          <a class="btn tiny outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card small">
+        <img src="best car/jaguar cars.jpeg" alt="Jaguar">
+        <div class="card-body">
+          <h3 class="company">Jaguar</h3><div class="model">XE</div>
+          <p class="about">Full risk cover and best new features of 2025.</p>
+          <div class="meta"><div class="price">₹2.5 Cr</div><div class="emi">EMI: ₹3,12,000/mo</div></div>
+          <a class="btn tiny outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card small">
+        <img src="best car/scorpio.avif" alt="Mahindra Scorpio">
+        <div class="card-body">
+          <h3 class="company">Mahindra Scorpio</h3><div class="model">S11</div>
+          <p class="about">14–16 kmpl, 7 to 9 seater, powerful engine.</p>
+          <div class="meta"><div class="price">₹16.40 L</div><div class="emi">EMI: ₹40,500/mo</div></div>
+          <a class="btn tiny outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card small">
+        <img src="best car/thar cars.jpeg" alt="Mahindra Thar">
+        <div class="card-body">
+          <h3 class="company">Mahindra Thar</h3><div class="model">Roxx</div>
+          <p class="about">Solid build and dynamic off-road driving experience.</p>
+          <div class="meta"><div class="price">₹12.0 L</div><div class="emi">EMI: ₹45,300/mo</div></div>
+          <a class="btn tiny outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card small">
+        <img src="best car/Alto 800 car.jpg" alt="Maruti Alto 800">
+        <div class="card-body">
+          <h3 class="company">Maruti Suzuki</h3><div class="model">Alto 800</div>
+          <p class="about">Lowest price, great fuel efficiency, best starter car.</p>
+          <div class="meta"><div class="price">₹4.5 L</div><div class="emi">EMI: ₹25,000/mo</div></div>
+          <a class="btn tiny outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CAR VIDEO -->
+  <section id="videos" class="section">
+    <h2 class="section-title">Car Feature Watch</h2>
+    <div class="video-feature">
+      <div class="video-left">
+        <video id="carVideo" playsinline muted loop controls>
+          <source src="bikes/SSYouTube.online_Audi India  Celebrating Journeys of Imagination_1080p.mp4" type="video/mp4">
+          Your browser does not support video.
+        </video>
+      </div>
+      <div class="video-right">
+        <h3>2025 — Sport Edition</h3>
+        <ul class="feature-list">
+          <li>Seating Capacity: The Q7 can accommodate up to seven people with standard three rows of seating.</li>
+          <li>Euro NCAP Rating: The vehicle has received a 5-star Euro NCAP safety rating.</li>
+          <li>Audi Drive Select: Choose between various driving modes to alter the vehicle's dynamics.</li>
+          <li>Premium Sound: An immersive 3D audio experience with Bang & Olufsen Sound system.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAR CAROUSEL -->
+  <section class="section">
+    <h2 class="section-title">Explore Car Models</h2>
+    <div class="carousel-wrap">
+      <button class="carousel-btn" onclick="scrollCarousel('carsStrip', -1)" aria-label="Previous">‹</button>
+      <div class="carousel" id="carsStrip">
+        <div class="circle-item"><img src="best car/honda city cars.avif" alt="Honda City"><div class="label">Honda City</div></div>
+        <div class="circle-item"><img src="best car/XUV 700 car.avif" alt="XUV 700"><div class="label">XUV 700</div></div>
+        <div class="circle-item"><img src="best car/maruti suzuki.webp" alt="Maruti"><div class="label">Maruti Suzuki</div></div>
+        <div class="circle-item"><img src="cars/mercidesCard.jpg" alt="Mercedes"><div class="label">Mercedes</div></div>
+        <div class="circle-item"><img src="cars/heroCars.avif" alt="Audi R8"><div class="label">Audi R8 V10</div></div>
+        <div class="circle-item"><img src="best car/scorpio.avif" alt="Scorpio"><div class="label">Scorpio</div></div>
+        <div class="circle-item"><img src="best car/jaguar cars.jpeg" alt="Jaguar"><div class="label">Jaguar</div></div>
+        <div class="circle-item"><img src="best car/kia seltas.jpeg" alt="Kia Seltos"><div class="label">Kia Seltos</div></div>
+        <div class="circle-item"><img src="best car/hyundai venue.jpeg" alt="Hyundai Venue"><div class="label">Hyundai Venue</div></div>
+        <div class="circle-item"><img src="best car/thar cars.jpeg" alt="Thar"><div class="label">Thar</div></div>
+        <div class="circle-item"><img src="best car/BMW car.jpg" alt="BMW"><div class="label">BMW</div></div>
+        <div class="circle-item"><img src="best car/Mahindra thar.jpg" alt="Thar T5"><div class="label">Thar T5</div></div>
+      </div>
+      <button class="carousel-btn" onclick="scrollCarousel('carsStrip', 1)" aria-label="Next">›</button>
+    </div>
+  </section>
+
+  <!-- FEATURED CARS & BIKES -->
+  <section class="section">
+    <h2 class="section-title">Featured Cars & Bikes</h2>
+    <div class="cards-grid">
+      <article class="card">
+        <img src="best car/BMW car.jpg" alt="BMW M1 Hommage">
+        <div class="card-body">
+          <h3 class="company">BMW M1 Hommage</h3>
+          <div class="model">M1 Hommage</div>
+          <p class="about">Design inspiration for the later production hybrid sports car by BMW.</p>
+          <div class="meta"><div class="price">₹2.17 L</div><div class="emi">EMI: ₹12,850/mo</div></div>
+          <a class="btn outline" href="cars.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="bikes/Yahma Mt15 bike.avif" alt="Yamaha R15 V4">
+        <div class="card-body">
+          <h3 class="company">Yamaha</h3>
+          <div class="model">R15 V4</div>
+          <p class="about">Sporty handling and modern electronics for the true rider.</p>
+          <div class="meta"><div class="price">₹1.9 L</div><div class="emi">EMI: ₹3,600/mo</div></div>
+          <a class="btn outline" href="bike.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews-section">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="reviews-wrap">
+      <div class="reviews-track" id="reviewsTrack">
+        <!-- Original set -->
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=11" alt="Rohan"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Best car dealership experience! Excellent service, quick delivery, and smooth financing process."</p><span class="name">— Rohan Sharma</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=52" alt="Meena"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Amazing collection of premium cars. Staff was very friendly and helped me choose the right model."</p><span class="name">— Meena Gupta</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=48" alt="Vikram"></div><div class="r-body"><div class="stars">★★★★☆</div><p>"Affordable EMI options and fast paperwork. Got my Scorpio delivered within 3 days. Highly recommended!"</p><span class="name">— Vikram Singh</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=44" alt="Kavita"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Loved the car quality & customer support. Delivery was super fast — just 3 days after booking!"</p><span class="name">— Kavita Verma</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=32" alt="Arjun"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Great selection of both luxury and budget-friendly vehicles. Transparent pricing with no hidden charges."</p><span class="name">— Arjun Mehta</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=29" alt="Priya"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Outstanding after-sales service. The team is always available to help. My go-to dealership in Jaipur!"</p><span class="name">— Priya Rajput</span></div></div>
+        <!-- Duplicate set for seamless loop -->
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=11" alt="Rohan"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Best car dealership experience! Excellent service, quick delivery, and smooth financing process."</p><span class="name">— Rohan Sharma</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=52" alt="Meena"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Amazing collection of premium cars. Staff was very friendly and helped me choose the right model."</p><span class="name">— Meena Gupta</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=48" alt="Vikram"></div><div class="r-body"><div class="stars">★★★★☆</div><p>"Affordable EMI options and fast paperwork. Got my Scorpio delivered within 3 days. Highly recommended!"</p><span class="name">— Vikram Singh</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=44" alt="Kavita"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Loved the car quality & customer support. Delivery was super fast — just 3 days after booking!"</p><span class="name">— Kavita Verma</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=32" alt="Arjun"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Great selection of both luxury and budget-friendly vehicles. Transparent pricing with no hidden charges."</p><span class="name">— Arjun Mehta</span></div></div>
+        <div class="review"><div class="avatar"><img src="https://i.pravatar.cc/80?img=29" alt="Priya"></div><div class="r-body"><div class="stars">★★★★★</div><p>"Outstanding after-sales service. The team is always available to help. My go-to dealership in Jaipur!"</p><span class="name">— Priya Rajput</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED BIKES -->
+  <section id="bikes-section" class="section">
+    <h2 class="section-title">Featured Bikes</h2>
+    <div class="cards-grid">
+      <article class="card">
+        <img src="bikes/BMW m 1000.avif" alt="BMW M1000">
+        <div class="card-body">
+          <h3 class="company">BMW M1000</h3><div class="model">M1000 RR</div>
+          <p class="about">Powered by a 999cc four-cylinder engine producing 212 hp at 14,500 rpm.</p>
+          <div class="meta"><div class="price">₹42.5 L</div><div class="emi">EMI: ₹48,500/mo</div></div>
+          <a class="btn outline" href="bike.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="bikes/Yahma r15.jpg" alt="Yamaha R15">
+        <div class="card-body">
+          <h3 class="company">Yamaha R15</h3><div class="model">R15 V4</div>
+          <p class="about">Sports bike with a 155cc engine and features like a quick shifter and traction control.</p>
+          <div class="meta"><div class="price">₹1.75 L</div><div class="emi">EMI: ₹12,000/mo</div></div>
+          <a class="btn outline" href="bike.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="bikes/Yahma Mt15 bike.avif" alt="Yamaha MT15">
+        <div class="card-body">
+          <h3 class="company">Yamaha MT15</h3><div class="model">MT15</div>
+          <p class="about">Naked sports bike with the best engine and smooth, powerful performance.</p>
+          <div class="meta"><div class="price">₹8.5 L</div><div class="emi">EMI: ₹11,300/mo</div></div>
+          <a class="btn outline" href="bike.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="bikes/honda bike.webp" alt="Honda Hornet 2.0">
+        <div class="card-body">
+          <h3 class="company">Honda Hornet 2.0</h3><div class="model">Hornet 2.0</div>
+          <p class="about">12L fuel tank, 125kg kerb weight, luxury feel with reliable 184cc engine.</p>
+          <div class="meta"><div class="price">₹1.70 L</div><div class="emi">EMI: ₹20,600/mo</div></div>
+          <a class="btn outline" href="bike.html" target="_blank">Book Now</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- BEST BIKES 2025 -->
+  <section class="section">
+    <h2 class="section-title">Best Bikes of 2025</h2>
+    <div class="cards-grid">
+      <article class="card small">
+        <img src="bikes/Yahma Mt15 bike.avif" alt="Yamaha MT15">
+        <div class="card-body"><h3 class="company">Yamaha MT15</h3><div class="model">MT15</div><p class="about">Naked sports bike, aggressive and powerful engine.</p><div class="meta"><div class="price">₹8.0 L</div><div class="emi">EMI: ₹30,000/mo</div></div><a class="btn tiny outline" href="bike.html" target="_blank">Book Now</a></div>
+      </article>
+      <article class="card small">
+        <img src="bikes/bajaj  plusar n160.avif" alt="Bajaj Pulsar">
+        <div class="card-body"><h3 class="company">Bajaj Pulsar</h3><div class="model">N160</div><p class="about">Popular with balance of comfort & efficiency.</p><div class="meta"><div class="price">₹1.50 L</div><div class="emi">EMI: ₹15,000/mo</div></div><a class="btn tiny outline" href="bike.html" target="_blank">Book Now</a></div>
+      </article>
+      <article class="card small">
+        <img src="bikes/honda cb650r.jpg" alt="Honda CB650R">
+        <div class="card-body"><h3 class="company">Honda CB650R</h3><div class="model">CB650R</div><p class="about">Most popular mid-range bike with best features for everyone.</p><div class="meta"><div class="price">₹2.5 L</div><div class="emi">EMI: ₹35,800/mo</div></div><a class="btn tiny outline" href="bike.html" target="_blank">Book Now</a></div>
+      </article>
+      <article class="card small">
+        <img src="bikes/Royal Enifield  huntar350.webp" alt="Royal Enfield Hunter 350">
+        <div class="card-body"><h3 class="company">Royal Enfield</h3><div class="model">Hunter 350</div><p class="about">Street bike at ₹2.6L — classic style meets modern tech.</p><div class="meta"><div class="price">₹2.6 L</div><div class="emi">EMI: ₹38,200/mo</div></div><a class="btn tiny outline" href="bike.html" target="_blank">Book Now</a></div>
+      </article>
+      <article class="card small">
+        <img src="bikes/Honda cb125.avif" alt="Honda CB125">
+        <div class="card-body"><h3 class="company">Honda CB125</h3><div class="model">CB125</div><p class="about">Flexible seating with best mileage and strong engine.</p><div class="meta"><div class="price">₹1.4 L</div><div class="emi">EMI: ₹24,000/mo</div></div><a class="btn tiny outline" href="bike.html" target="_blank">Book Now</a></div>
+      </article>
+      <article class="card small">
+        <img src="bikes/honda bike.avif" alt="Honda Hornet">
+        <div class="card-body"><h3 class="company">Honda Hornet 2.0</h3><div class="model">Hornet 2.0</div><p class="about">12L tank, 125kg kerb weight, long-term reliability with 184cc.</p><div class="meta"><div class="price">₹2.3 L</div><div class="emi">EMI: ₹29,000/mo</div></div><a class="btn tiny outline" href="bike.html" target="_blank">Book Now</a></div>
+      </article>
+      <article class="card small">
+        <img src="bikes/Yahma r15.jpg" alt="Yamaha R15">
+        <div class="card-body"><h3 class="company">Yamaha R15</h3><div class="model">R15 V4</div><p class="about">Smooth sports bike for every terrain. Solid and dynamic.</p><div class="meta"><div class="price">₹4.0 L</div><div class="emi">EMI: ₹38,999/mo</div></div><a class="btn tiny outline" href="bike.html" target="_blank">Book Now</a></div>
+      </article>
+      <article class="card small">
+        <img src="bikes/Mv Agust.jpeg" alt="MV Agusta">
+        <div class="card-body"><h3 class="company">MV Agusta</h3><div class="model">Agusta</div><p class="about">Street bike with golden color — a rare collector's ride.</p><div class="meta"><div class="price">₹5.5 L</div><div class="emi">EMI: ₹34,500/mo</div></div><a class="btn tiny outline" href="bike.html" target="_blank">Book Now</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- BIKE VIDEO -->
+  <section class="section">
+    <h2 class="section-title">Bike Feature — Watch</h2>
+    <div class="video-feature">
+      <div class="video-left">
+        <video id="bikeVideo" playsinline muted loop controls>
+          <source src="All-new Pulsarmania Is Here. Maniacs Wanted!_720p (1).mp4" type="video/mp4">
+          Your browser does not support video.
+        </video>
+      </div>
+      <div class="video-right">
+        <h3>Rider Edition 2025</h3>
+        <ul class="feature-list">
+          <li>Engine Options: 2.0L turbocharged inline-4 and 3.0L V6 (335 hp) with 48v mild-hybrid.</li>
+          <li>Transmission: 8-speed Tiptronic automatic, standard on all models.</li>
+          <li>Drive Select: Multiple driving modes to alter the vehicle's dynamics.</li>
+          <li>Euro NCAP: Full 5-star Euro NCAP safety rating.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIKE CAROUSEL -->
+  <section class="section">
+    <h2 class="section-title">Bike Models — Explore</h2>
+    <div class="carousel-wrap">
+      <button class="carousel-btn" onclick="scrollCarousel('bikesStrip', -1)" aria-label="Previous">‹</button>
+      <div class="carousel" id="bikesStrip">
+        <div class="circle-item"><img src="bikes/bajaj  plusar n160.avif" alt="Bajaj Pulsar"><div class="label">Bajaj Pulsar</div></div>
+        <div class="circle-item"><img src="bikes/honda cb650r.jpg" alt="Honda CB650R"><div class="label">Honda CB650R</div></div>
+        <div class="circle-item"><img src="bikes/Honda cb125.avif" alt="Honda CB125"><div class="label">Honda CB125</div></div>
+        <div class="circle-item"><img src="bikes/BMW m 1000.avif" alt="BMW M1000"><div class="label">BMW M1000</div></div>
+        <div class="circle-item"><img src="bikes/honda bike 1.webp" alt="Honda VS4"><div class="label">Honda VS4</div></div>
+        <div class="circle-item"><img src="bikes/Yahma Mt15 bike.avif" alt="Yamaha MT15"><div class="label">Yamaha MT15</div></div>
+        <div class="circle-item"><img src="bikes/Yahma r15.jpg" alt="Yamaha R15"><div class="label">Yamaha R15</div></div>
+        <div class="circle-item"><img src="bikes/Splender bike.avif" alt="Splendor"><div class="label">Splendor</div></div>
+        <div class="circle-item"><img src="bikes/Mv Agust.jpeg" alt="MV Agusta"><div class="label">MV Agusta</div></div>
+        <div class="circle-item"><img src="bikes/honda bike.webp" alt="Honda Hornet"><div class="label">Honda Hornet</div></div>
+        <div class="circle-item"><img src="bikes/Royal Enifield  huntar350.webp" alt="Royal Enfield"><div class="label">Royal Enfield</div></div>
+        <div class="circle-item"><img src="bikes/Dukati 1299.jpeg" alt="Ducati 1299"><div class="label">Ducati 1299</div></div>
+      </div>
+      <button class="carousel-btn" onclick="scrollCarousel('bikesStrip', 1)" aria-label="Next">›</button>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section id="contact" class="section form-section">
+    <div class="form-card">
+      <div class="form-card-header">
+        <div class="form-badge">📩 Get In Touch</div>
+        <h2>Book an Inquiry</h2>
+        <p>Fill in your details and our team will reach out within 24 hours.</p>
+      </div>
+      <form id="mainForm" onsubmit="handleSubmit(event)">
+        <div class="field-group">
+          <div class="field-wrap">
+            <label for="fname">Full Name</label>
+            <input id="fname" name="name" placeholder="e.g. Rohan Sharma" required>
+          </div>
+          <div class="field-wrap">
+            <label for="fphone">Phone Number</label>
+            <input id="fphone" name="phone" placeholder="+91 98765 43210" required>
+          </div>
+        </div>
+        <div class="field-wrap">
+          <label for="femail">Email Address</label>
+          <input id="femail" name="email" placeholder="you@example.com" required type="email">
+        </div>
+        <div class="field-wrap">
+          <label for="fmsg">Your Message</label>
+          <textarea id="fmsg" name="message" placeholder="Tell us which car or bike you're interested in..."></textarea>
+        </div>
+        <button type="submit">Submit Inquiry →</button>
+        <div id="formSuccess" class="success-toast" role="status" aria-live="polite">✅ Thanks! Your inquiry has been received. We'll contact you shortly.</div>
+      </form>
+      <div class="form-trust">
+        <span>🔒 <b>100% Secure</b></span>
+        <span>⚡ <b>24hr Response</b></span>
+        <span>🏆 <b>Trusted Since 2015</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="logo">Jaipur Motors</div>
+        <p>Your trusted destination for premium cars and bikes in Jaipur. Modern design, trusted brands, flexible EMI options.</p>
+        <div class="footer-socials">
+          <a class="social-btn" href="https://www.instagram.com/rohi_tsingh7773" aria-label="Instagram">📸</a>
+          <a class="social-btn" href="https://github.com/Rohit-singhRajput7773" aria-label="Github">💻</a>
+          <a class="social-btn" href="https://youtube.com/@animals_ai_storyt?si=jOYIXf4gGTzCHOiU" aria-label="YouTube">▶️</a>
+          <a class="social-btn" href="https://www.linkedin.com/in/rohit-singh-709648320" aria-label="Linkdin">💼</a>
+          <!-- <a class="social-btn" href="#" aria-label="Twitter"></a> -->
+        </div>
+      </div>
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#cars-section">Cars</a></li>
+          <li><a href="#bikes-section">Bikes</a></li>
+          <li><a href="#best2025">Best of 2025</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Top Brands -->
+      <div class="footer-col">
+        <h4>Top Brands</h4>
+        <ul>
+          <li><a href="#">Lamborghini</a></li>
+          <li><a href="#">Mercedes</a></li>
+          <li><a href="#">BMW</a></li>
+          <li><a href="#">Mahindra</a></li>
+          <li><a href="#">Yamaha</a></li>
+          <li><a href="#">Royal Enfield</a></li>
+        </ul>
+      </div>
+      <!-- Contact Info -->
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><a href="tel:+911234567890">📞 +91 123 456 7890</a></li>
+          <li><a href="mailto:info@jaipurmotors.in">✉️ info@jaipurmotors.in</a></li>
+          <li><a href="#">📍 Raja Park, Jaipur, Rajasthan</a></li>
+          <li><a href="#">🕐 Mon–Sat: 9am – 7pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Jaipur Motors. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>

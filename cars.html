@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cars — Jaipur Motors</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav" style="position:static;margin:18px auto;max-width:1200px;">
+    <div class="nav-left"><div class="logo">Jaipur Motors</div></div>
+    <button onclick="window.close?.()" style="background:none;border:0;cursor:pointer;color:var(--muted)">Close</button>
+  </header>
+
+  <main style="max-width:1200px;margin:22px auto;padding:18px">
+    <h1 style="text-align:center;margin-bottom:18px">All Available Cars</h1>
+    <div class="cards-grid">
+      <!-- Repeat cards (example 6) -->
+      <article class="card">
+      <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=1200&auto=format&fit=crop&s=6c1b3a9d3f5c9a1b2d3e4f5a6b7c8d9e">
+      <div class="card-body"><h3>Audi R8</h3><div class="model">R8 V10</div>
+      <p class="about">The vechile is manufactured bt the german automotive company Audi.</p>
+      <div class="meta"><div class="price">₹2.5Cr</div><div class="emi">EMI: ₹420,000/mo</div></div></div>
+    </article>
+
+      <article class="card">
+        <img src="cars/mercidesCard.jpg">
+        <div class="card-body"><h3>Mercides</h3><div class="model">AMG GT</div>
+        <p class="about">Spacious Mercides with advanced safety & infotainment systems.</p>
+        <div class="meta"><div class="price">₹3.5Cr</div><div class="emi">EMI: ₹380,900/mo</div></div></div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1200&auto=format&fit=crop&s=c2d6c74f9d0b7afd8b24a1f0a3dcb2d1">
+        <div class="card-body"><h3>Lamborghini</h3><div class="model">Huracan</div>
+        <p class="about">A sleek with premium features and Efficient mileage.</p>
+        <div class="meta"><div class="price">₹4.9cr</div><div class="emi">EMI: ₹618,000/mo</div></div></div>
+      </article>
+
+      <article class="card"><img src="best car/BMW car.jpg">
+        <div class="card-body"><h3>Toyota Camry</h3>
+          <div class="model">Executive sedan</div>
+          <p class="about">Luxury & longevity.</p>
+          <div class="meta"><div class="price">₹24.0L</div>
+          <div class="emi">EMI: ₹28,600/mo</div>
+        </div></div></article>
+
+      <article class="card"><img src="best car/XUV 700 car.avif">
+        <div class="card-body"><h3>Maruti Grand Vitara</h3>
+          <div class="model">Efficient SUV</div>
+          <p class="about">Smart features & mileage.</p>
+          <div class="meta"><div class="price">₹9.7L</div>
+          <div class="emi">EMI: ₹11,200/mo</div>
+        </div></div></article>
+
+      <article class="card"><img src="best car/scorpio.avif">
+        <div class="card-body"><h3>BMW M1 Hommage</h3>
+          <div class="model">M1 Hommage</div>
+          <p class="about">The M1 Hommage design served as inspiration for the later production hybrid sports car, the BMW</p>
+          <div class="meta"><div class="price">₹2.17L</div>
+          <div class="emi">EMI: ₹12,850/mo</div>
+        </div></div></article>
+
+      <article class="card"><img src="best car/kia seltas.jpeg">
+        <div class="card-body"><h3>Kia Seltos</h3>
+          <div class="model">Seltos</div>
+          <p class="about">A Compact and rugged SUV. The 2025 model is available.</p>
+          <div class="meta"><div class="price">₹14.5L</div>
+          <div class="emi">EMI: ₹42,000/mo</div>
+        </div></div></article>
+
+      <article class="card"><img src="best car/hyundai venue.jpeg">
+        <div class="card-body"><h3>hyundai Venue</h3>
+          <div class="model">Venue</div>
+          <p class="about">Compact SUV with tech-packed features.</p>
+          <div class="meta"><div class="price">₹8.9L</div>
+          <div class="emi">EMI: ₹10,2000/mo</div>
+        </div></div></article>
+    </div>
+<!-- booking cars form  -->
+
+<section id="contact" class="section form-section">
+    <h2 class="section-title" style="margin-bottom:0;">Book Inquiry</h2>
+
+    <div class="form-card">
+      <!-- Card header -->
+      <div class="form-card-header">
+        <div class="form-badge">🚗 &nbsp;Quick Booking</div>
+        <h2>Get In Touch With Us</h2>
+        <p>Fill in your details and our team will contact you within 24 hours.</p>
+      </div>
+
+      <!-- The original form — unchanged IDs and names -->
+      <form id="mainForm">
+        <div class="field-group">
+          <div class="field-wrap">
+            <label for="inp-name">Full Name</label>
+            <input id="inp-name" name="name" placeholder="e.g. Rohan Sharma" required>
+          </div>
+          <div class="field-wrap">
+            <label for="inp-phone">Phone Number</label>
+            <input id="inp-phone" name="phone" placeholder="+91 98765 43210" required>
+          </div>
+        </div>
+
+        <div class="field-wrap">
+          <label for="inp-email">Email Address</label>
+          <input id="inp-email" name="email" placeholder="you@example.com" required type="email">
+        </div>
+
+        <div class="field-wrap">
+          <label for="inp-msg">Message</label>
+          <textarea id="inp-msg" name="message" placeholder="Tell us which car or bike you're interested in…"></textarea>
+        </div>
+
+        <button class="btn primary" type="submit">🚀 &nbsp;Submit Inquiry</button>
+        <div id="formSuccess" class="success-toast" role="status" aria-live="polite">
+          ✅ &nbsp;Thanks — we'll be in touch shortly!
+        </div>
+      </form>
+
+      <!-- Trust indicators -->
+      <div class="form-trust">
+        <span>🔒 <b>100% Secure</b></span>
+        <span>⚡ <b>24hr Response</b></span>
+        <span>🏆 <b>Trusted by 5,000+</b></span>
+        <span>📞 <b>Free Consultation</b></span>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer" style="margin-top:40px">
+    <div style="max-width:1200px;margin:0 auto;padding:18px;text-align:center">© 2025 Jailur Motors</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
